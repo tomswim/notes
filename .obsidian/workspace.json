@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "786613dd0b341bb5",
+    "type": "split",
+    "children": [
+      {
+        "id": "eee232af9d2063ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43a2c9a3e0be3a5f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "devNotes/Missing Semester.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Missing Semester"
+            }
+          },
+          {
+            "id": "91a55eb78a25b006",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "devNotes/Adobe/Resolved.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Resolved"
+            }
+          },
+          {
+            "id": "d540662885c543d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "devNotes/Adobe/Tomorrow.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tomorrow"
+            }
+          },
+          {
+            "id": "22e52d883e8f3260",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "devNotes/Missing Semester.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Missing Semester"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f3dd2f57e1c80d99",
+    "type": "split",
+    "children": [
+      {
+        "id": "a5b320cda3aeb629",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4363d7bd55de9788",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "992be1205f4871f0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f4e5ce78cecae008",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e5d1fd2205fa9fdf",
+    "type": "split",
+    "children": [
+      {
+        "id": "e8a9c8d56886e5fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dccb4f9588fcc33f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "devNotes/Missing Semester.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Missing Semester"
+            }
+          },
+          {
+            "id": "a0f3aea4e2a7bbe2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "devNotes/Missing Semester.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Missing Semester"
+            }
+          },
+          {
+            "id": "7cea3d7377d7d146",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "493af65692798d78",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e48a65457b7d7b82",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "devNotes/Missing Semester.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Missing Semester"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "22e52d883e8f3260",
+  "lastOpenFiles": [
+    "devNotes/Welcome.md",
+    "devNotes/Untitled 1.md",
+    "devNotes/Adobe/Notes.md",
+    "devNotes/Adobe/Tomorrow.md",
+    "devNotes/Adobe/Resolved.md",
+    "devNotes/Missing Semester.md",
+    "devNotes/Adobe",
+    "devNotes/Adobe/Indra/Access Control.md"
+  ]
+}

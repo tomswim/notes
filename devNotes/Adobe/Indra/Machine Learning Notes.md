@@ -1,0 +1,51 @@
+Artificial Intelligence
+- Includes anything realted to computers mimicing human intelligence
+- Examples
+	- Robots
+	- Self Driving cars
+- Machine Learning (subset)
+	- Allows computers to learn without being explicitly programmed
+		- Autonomous learning
+	- Supervised learning
+		- example
+			- dog versus cats using labeled pictures for training
+		- Description
+			- Labeled data
+			- task-driven
+			- identifies a goal
+		- Types
+			- Classification
+				- Predicts a categorical variable
+					- Determines whether a picture is a cat or a dog
+				- Model used
+					- Logistic regression
+			- Regression
+				- Predicts a numeric variable
+					- Forecast sales for a product based on past sales
+				- Model used
+					- Linear regression
+	- Unsupervised learning
+		- example
+			- breeds of dogs without labels, finds patterns itself
+		- description
+			- Unlabeled data
+			- data-driven
+			- identifies a pattern
+		- Types
+			- Clustering
+				- Groups together data points
+				- Model used
+					- k-means clustering
+			- Association
+				- Identified underlying relationships
+				- Model used
+					- Association rule learning
+			- Dimensionality reduction
+				- Reduces the number of dimensions
+				- Model used
+					- Principal component analysis
+- 
+	- Deep learning, adds layers
+		- Generative AI
+			- Creates content or performs tasks based on requests
+			- LLMs
